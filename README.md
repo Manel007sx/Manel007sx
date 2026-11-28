@@ -10,7 +10,7 @@ JavaScript · TypeScript · HTML · C++ · Git/GitHub
 Estágio ou vaga júnior em desenvolvimento web.
 
 ## 📫 Contato
-[seu e-mail] · [seu LinkedIn]
+duzao139@gmail.com · https://www.linkedin.com/in/emanuel-sampaio-1879ba452/
 <!--
 **Manel007sx/Manel007sx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
