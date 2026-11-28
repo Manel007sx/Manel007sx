@@ -1,5 +1,16 @@
-## Hi there 👋
+# Olá, sou o Emanuel 👋
 
+Estudante de Análise e Desenvolvimento de Sistemas (UNIFACIG, 4º semestre)
+com 4 anos de experiência em suporte de redes e informática.
+
+## 🛠️ Tecnologias
+JavaScript · TypeScript · HTML · C++ · Git/GitHub
+
+## 🎯 Objetivo
+Estágio ou vaga júnior em desenvolvimento web.
+
+## 📫 Contato
+[seu e-mail] · [seu LinkedIn]
 <!--
 **Manel007sx/Manel007sx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
